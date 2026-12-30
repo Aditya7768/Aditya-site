@@ -3,6 +3,6 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "build": "rm -rf dist && mkdir dist && cp -r index.html 404.html favicon.svg resume.pdf img dist/"
+    "build": "rm -rf dist && mkdir dist && cp -r index.html 404.html favicon.svg style.css script.js resume.pdf img dist/"
   }
 }
